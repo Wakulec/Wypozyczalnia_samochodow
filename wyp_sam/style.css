@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #eeeeee;
+}
+
+header {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #444444;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.samochody {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.auto {
+    background-color: white;
+    width: 280px;
+    padding: 15px;
+    text-align: center;
+    margin: 10px;
+}
+
+.auto img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+form {
+    background-color: white;
+    width: 300px;
+    padding: 20px;
+    margin: 20px auto;
+}
+
+input {
+    width: 95%;
+    padding: 8px;
+    margin: 8px 0;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.komunikat {
+    text-align: center;
+    color: green;
+}
+
+table {
+    width: 95%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+td, th {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #333333;
+    color: white;
+}
